@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XL Brand</title>
+<meta name="claude:search" content="A one-page website for XL Brand, a clothing, shoe and trekking gear shop beside Hotel Tibet in Boudha, Kathmandu. Visitors see an animated drawing of the shop, filter what it sells, build a trek kit by dragging gear onto a person, and find hours, phone and directions. White and purple style matching the shop's point-of-sale app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+:root{--bg:#fff;--page:#F5F5FA;--ink:#15131F;--mut:#6B6880;--soft:#F1EBFE;--line:#DDD0FB;--main:#7C3AED;--deep:#6D28D9;--acc:#EA7A1F;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,52px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:700 16px Inter,system-ui,sans-serif;text-decoration:none;border:2px solid currentColor;background:none;color:var(--main);cursor:pointer}
+.btn:focus-visible,.chip:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.solid{background:var(--main);color:#fff;border-color:var(--main)}
+.lab{font:500 13px/1.3 var(--mono);color:var(--main)}
+.js .reveal{opacity:0}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+#prog{position:fixed;top:0;left:0;right:0;height:4px;background:var(--acc);transform-origin:0 50%;transform:scaleX(0);z-index:9}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font:800 24px Inter,system-ui,sans-serif;text-decoration:none}
+.logo b{background:#fff;color:var(--deep);padding:0 8px;margin-right:6px;border-radius:4px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-weight:600}
+nav ul a{text-decoration:none;display:inline-block;padding:10px 0}
+nav ul a:hover{text-decoration:underline}
+nav .solid{background:#fff;color:var(--deep);border-color:#fff;min-height:44px}
+@media(max-width:700px){nav ul{display:none}}
+</style>
+<div id="prog" aria-hidden="true"></div>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top"><b>XL</b>BRAND</a>
+    <ul>
+      <li><a href="#shop">What we sell</a></li>
+      <li><a href="#kit">Trek kit</a></li>
+      <li><a href="#visit">Visit us</a></li>
+    </ul>
+    <a class="btn solid" href="tel:+9779851161818">Call 985-1161818</a>
+  </div>
+</nav>
+
+<style>
+.hero{padding:clamp(32px,6vw,72px) 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(46px,6.4vw,90px)}
+.hero h1 .m{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.hero h1 .w{display:inline-block}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:32ch;margin:20px 0 28px}
+.hero p.lab{max-width:none;margin:0 0 14px;font-size:13px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.shopfront{width:100%;height:auto;display:block;overflow:visible}
+.tilt{perspective:900px}
+#tiltin{transform-style:preserve-3d}
+#front .it{transform-box:fill-box;transform-origin:50% 0;cursor:pointer}
+.fronttools{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}
+.fronttools button{min-height:44px;padding:0 16px;font-size:14px}
+.badge{display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:6px 16px;border-radius:999px;background:var(--soft);color:var(--deep);font:500 14px/1.3 var(--mono);margin-bottom:16px}
+.badge i{width:10px;height:10px;border-radius:50%;background:var(--main);flex:none}
+.badge.shut{background:#FDEFE3;color:#9a4a0a}.badge.shut i{background:var(--acc)}
+.hours-badge{margin:0 0 14px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="badge hp" id="badge" aria-live="polite"><i></i><span>Open daily, 9 AM to 8 PM</span></p>
+      <h1 id="h1">Clothes, shoes and trekking gear</h1>
+      <p class="hp">For men, women and kids, beside Hotel Tibet in Boudha. Serving the neighbourhood for 13 years.</p>
+      <div class="cta hp">
+        <a class="btn solid" href="tel:+9779851161818">Call the shop</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=XL+BRAND+Boudhanath+Sadak+Kathmandu">Get directions</a>
+      </div>
+    </div>
+    <div class="tilt"><div id="tiltin">
+    <svg class="shopfront" id="front" viewBox="0 0 600 440" role="img" aria-label="Drawing of the XL Brand shop front with shoes on shelves, jackets on mannequins, bags and a suitcase">
+      <g class="frame">
+        <rect x="20" y="40" width="560" height="400" fill="#6D28D9"/>
+        <rect x="20" y="40" width="560" height="56" fill="#15131F"/>
+        <rect x="44" y="112" width="512" height="328" fill="#ffffff"/>
+      </g>
+      <text x="300" y="80" fill="#fff" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="30" text-anchor="middle" letter-spacing="2" class="sign">XL BRAND</text>
+      <rect x="50" y="118" width="500" height="300" fill="none" stroke="#DDD0FB" stroke-width="2" stroke-dasharray="8 6" class="keep"/>
+      <g class="it">
+        <rect x="60" y="130" width="170" height="8" fill="#cfcfcf"/><rect x="60" y="190" width="170" height="8" fill="#cfcfcf"/><rect x="60" y="250" width="170" height="8" fill="#cfcfcf"/>
+        <path d="M66 128h30l8-10h8v10h6v-4H66z" fill="#15131F"/><path d="M126 128h34l6-9h10v9H126z" fill="#7C3AED"/><path d="M182 128h32l8-9h8v9H182z" fill="#EA7A1F"/>
+        <path d="M66 188h34l6-9h10v9H66z" fill="#EA7A1F"/><path d="M126 188h30l8-10h8v10H126z" fill="#15131F"/><path d="M182 188h34l6-9h8v9H182z" fill="#fff" stroke="#15131F" stroke-width="2"/>
+        <path d="M66 248h32l6-12h10v12H66z" fill="#8a6a4a"/><path d="M126 248h32l6-12h10v12H126z" fill="#8a6a4a"/><path d="M182 248h34l6-9h10v9H182z" fill="#7C3AED"/>
+      </g>
+      <g class="it">
+        <circle cx="300" cy="140" r="14" fill="#cfcfcf"/>
+        <path d="M268 160h64l10 120h-84z" fill="#7C3AED"/>
+        <path d="M268 160l-14 90h14zM332 160l14 90h-14z" fill="#5B21B6"/>
+        <path d="M300 160v120" stroke="#fff" stroke-width="3" fill="none"/>
+        <path d="M275 300h50l4 110h-58z" fill="#15131F"/>
+      </g>
+      <g class="it">
+        <circle cx="420" cy="140" r="14" fill="#cfcfcf"/>
+        <path d="M386 160h68l8 110h-84z" fill="#EA7A1F"/>
+        <path d="M384 190h72M382 220h76M380 250h80" stroke="#c4620f" stroke-width="3" fill="none"/>
+        <path d="M393 290h54l4 120h-62z" fill="#2a2a2a"/>
+      </g>
+      <g class="it">
+        <rect x="60" y="300" width="80" height="110" rx="18" fill="#15131F"/>
+        <rect x="74" y="340" width="52" height="40" rx="8" fill="#EA7A1F"/>
+        <path d="M78 300c0-26 44-26 44 0" fill="none" stroke="#15131F" stroke-width="7"/>
+      </g>
+      <g class="it">
+        <rect x="150" y="360" width="100" height="56" rx="22" fill="#7C3AED"/>
+        <path d="M170 360c0-22 60-22 60 0" fill="none" stroke="#7C3AED" stroke-width="6"/>
+        <path d="M160 384h80" stroke="#fff" stroke-width="3" stroke-dasharray="6 6" fill="none" class="keep"/>
+      </g>
+      <g class="it">
+        <rect x="486" y="286" width="58" height="130" rx="10" fill="#EA7A1F"/>
+        <path d="M500 286v130M515 286v130M530 286v130" stroke="#c4620f" stroke-width="3" fill="none"/>
+        <path d="M503 286v-22h24v22" fill="none" stroke="#15131F" stroke-width="5"/>
+        <circle cx="496" cy="420" r="6" fill="#15131F"/><circle cx="534" cy="420" r="6" fill="#15131F"/>
+      </g>
+      <rect x="20" y="426" width="560" height="14" fill="#15131F" class="frame"/>
+    </svg>
+    </div>
+    <div class="fronttools"><button class="btn" type="button" id="replay">Replay drawing</button><button class="btn" type="button" id="pausebtn" aria-pressed="false">Pause motion</button></div>
+    </div>
+  </div>
+</header>
+
+<style>
+#shop{background:var(--page);padding:clamp(56px,8vw,104px) 0}
+#shop .top{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+#shop .top p{max-width:46ch;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--ink);font:500 14px var(--mono);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--main);border-color:var(--main);color:#fff}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
+.cat{background:#fff;border:2px dashed var(--line);padding:24px;border-radius:8px;display:grid;gap:10px;align-content:start}
+.cat[hidden]{display:none}
+.cat.strong{background:var(--main);color:#fff;border:2px solid var(--main)}
+.cat h3{font-size:28px}
+.cat ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.cat li{border:1.5px solid currentColor;border-radius:999px;padding:3px 12px;font:500 13px/1.5 var(--mono)}
+#count{margin:16px 0 0;color:var(--mut)}
+</style>
+<section id="shop">
+  <div class="wrap">
+    <div class="top">
+      <h2>One shop for the whole family</h2>
+      <p>Everyday wear, school and office bags, and gear for the trail, all under one roof.</p>
+    </div>
+    <div class="chips" role="group" aria-label="Filter what we sell" id="chips"></div>
+    <div class="cats" id="cats"></div>
+    <p id="count" class="lab" aria-live="polite"></p>
+  </div>
+</section>
+
+<style>
+#kit{padding:clamp(56px,8vw,104px) 0}
+#kit .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
+#kit p{max-width:40ch}
+#stage{background:var(--page);border:2px dashed var(--line);border-radius:12px;touch-action:none;width:100%}
+.kitbtns{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.kitbtns .btn{min-height:44px;padding:0 16px;font-size:14px}
+.kitbtns .btn[disabled]{opacity:.45;cursor:default}
+#kitmsg{font:500 14px/1.5 var(--mono);color:var(--deep);min-height:3em}
+@media(max-width:860px){#kit .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="kit">
+  <div class="wrap">
+    <div>
+      <p class="lab">Try it</p>
+      <h2>Pack your trek kit</h2>
+      <p>Drag the cap, down jacket, trekking bag and shoes onto the trekker. Everything here is on our shelves, so bring the list to the counter.</p>
+      <div class="kitbtns" id="kitbtns" aria-label="Pack without dragging"></div>
+      <p id="kitmsg" aria-live="polite">0 of 4 packed.</p>
+      <button class="btn" id="kitreset" type="button">Start again</button>
+    </div>
+    <div id="stage" role="img" aria-label="Trek kit game: a trekker with four empty spots for a cap, a jacket, a bag and shoes, and the four items beside it to drag on"></div>
+  </div>
+</section>
+
+<style>
+#why{background:var(--deep);color:#fff;padding:clamp(56px,8vw,104px) 0}
+#why h2{max-width:18ch;margin-bottom:40px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}
+.stat{border:2px dashed rgba(255,255,255,.45);border-radius:8px;padding:24px}
+.stat b{display:block;font:800 clamp(52px,6.5vw,84px)/1 Inter,system-ui,sans-serif;letter-spacing:-.03em}
+.stat>span{display:block;margin-top:10px;font:500 13px/1.4 var(--mono);opacity:.85}
+</style>
+<section id="why">
+  <div class="wrap">
+    <h2>A neighbourhood shop people come back to</h2>
+    <div class="stats">
+      <div class="stat reveal"><b class="num" data-to="13" data-d="0">13</b><span>years serving Boudha</span></div>
+      <div class="stat reveal"><b class="num" data-to="7" data-d="0">7</b><span>days a week, 9 AM to 8 PM</span></div>
+      <div class="stat reveal"><b class="num" data-to="5" data-d="1">5.0</b><span>stars on Google</span></div>
+      <div class="stat reveal"><b class="num" data-to="3" data-d="0">3</b><span>ranges: men, women and kids</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#visit{padding:clamp(56px,8vw,104px) 0;background:var(--page)}
+#visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.card{background:#fff;border:2px solid var(--main);padding:clamp(24px,4vw,40px);border-radius:8px}
+.card h3{font-size:28px;margin-bottom:14px}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px}
+dt{font:500 13px/1.9 var(--mono);color:var(--main)}dd{margin:0}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line)}
+.hours li.today{background:var(--soft);color:var(--deep);font-weight:700;padding:8px 10px;border-radius:4px;border:0}
+#visit .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+@media(max-width:820px){#visit .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="visit">
+  <div class="wrap">
+    <div class="card reveal">
+      <h2 style="margin-bottom:24px">Visit the shop</h2>
+      <dl>
+        <dt>Where</dt><dd>Beside Hotel Tibet, Boudha Tusal, Boudhanath Sadak, Kathmandu 44600</dd>
+        <dt>Phone</dt><dd><a href="tel:+9779851161818">985-1161818</a></dd>
+        <dt>Facebook</dt><dd><a href="https://www.facebook.com/xlbrands/">facebook.com/xlbrands</a></dd>
+      </dl>
+      <div class="cta">
+        <a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=XL+BRAND+Boudhanath+Sadak+Kathmandu">Open in Google Maps</a>
+        <a class="btn" href="https://www.facebook.com/xlbrands/">Message on Facebook</a>
+      </div>
+    </div>
+    <div class="card reveal">
+      <h3>Opening hours</h3>
+      <p class="badge hours-badge" id="badge2"><i></i><span>Open daily, 9 AM to 8 PM</span></p>
+      <ul class="hours" id="hours"></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:#fff;padding:28px 0;font:500 13px var(--mono)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© XL Brand, Boudha, Kathmandu</span>
+    <span>Open every day, 9 AM to 8 PM</span>
+  </div>
+</footer>
+
+<script>/*LIBS*/</script>
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const M=window.Motion, K=window.Konva;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const anim=!!M&&!reduce;
+const showAll=()=>$$('.reveal').forEach(e=>e.style.opacity=1);
+
+/* ---------- categories + filter ---------- */
+const cats=[
+  ['Men','clothes',['Jackets','Jeans','T-shirts','Track suits','Underwear']],
+  ['Women','clothes',['Jackets','Tops','Pants','Winter wear']],
+  ['Kids','clothes kids',['Everyday wear','Winter wear','School bags']],
+  ['Shoes','shoes',['Sports shoes','Sneakers','Trekking shoes','Boots','Futsal boots','Sandals']],
+  ['Bags and travel','bags kids',['Trekking bags','School bags','Office bags','Gym bags','Suitcases']],
+  ['Trekking gear','trekking clothes shoes bags',['Down jackets','Trekking shoes','Trekking bags','Caps','Socks']],
+  ['Accessories','clothes',['Belts','Caps','Socks','Underwear']]
+];
+const chips=[['all','All'],['clothes','Clothes'],['shoes','Shoes'],['bags','Bags'],['trekking','Trekking'],['kids','Kids']];
+$('#cats').innerHTML=cats.map(([t,tags,xs],i)=>`<div class="cat reveal${i===0?' strong':''}" data-tags="${tags}"><h3>${t}</h3><ul>${xs.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('#chips').innerHTML=chips.map(([k,l])=>`<button class="chip" type="button" data-k="${k}" aria-pressed="${k==='all'}">${l}</button>`).join('');
+const cards=$$('.cat');
+const setCount=n=>$('#count').textContent=`Showing ${n} of ${cards.length} groups`;
+setCount(cards.length);
+$('#chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip'); if(!b) return;
+  $$('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));
+  const k=b.dataset.k;
+  const first=new Map(cards.map(c=>[c,c.getBoundingClientRect()]));
+  const wasHidden=new Map(cards.map(c=>[c,c.hidden]));
+  cards.forEach(c=>{c.hidden=!(k==='all'||c.dataset.tags.split(' ').includes(k));c.style.opacity=1});
+  const shown=cards.filter(c=>!c.hidden); setCount(shown.length);
+  if(!anim) return;
+  shown.forEach((c,i)=>{
+    if(wasHidden.get(c)){M.animate(c,{opacity:[0,1],scale:[.92,1]},{duration:.3,delay:i*.04,ease:'easeOut'});return;}
+    const a=first.get(c), r=c.getBoundingClientRect();
+    M.animate(c,{x:[a.left-r.left,0],y:[a.top-r.top,0]},{type:'spring',stiffness:420,damping:34});
+  });
+});
+
+/* ---------- hours ---------- */
+const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const today=new Date().getDay();
+$('#hours').innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d===today?'today':''}"><span>${days[d]}${d===today?' (today)':''}</span><span>9 AM to 8 PM</span></li>`).join('');
+
+/* ---------- open now (Nepal time) ---------- */
+const OPEN=9*60, CLOSE=20*60;
+const npt=()=>{const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kathmandu',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());const g=t=>+p.find(x=>x.type===t).value;return g('hour')*60+g('minute');};
+const dur=m=>{const h=Math.floor(m/60),mm=m%60;return (h?h+' h ':'')+(mm?mm+' min':'').trim()||'0 min';};
+const setBadge=()=>{
+  const now=npt(), open=now>=OPEN&&now<CLOSE;
+  const t=open?(CLOSE-now<=60?`Closing soon · closes at 8 PM`:`Open now · closes at 8 PM`)
+    :now<OPEN?`Closed now · opens at 9 AM, in ${dur(OPEN-now)}`:`Closed now · opens at 9 AM tomorrow`;
+  ['#badge','#badge2'].forEach(id=>{const b=$(id);b.classList.toggle('shut',!open);b.querySelector('span').textContent=t;});
+};
+setBadge(); setInterval(setBadge,30000);
+if(anim){const dots=$$('.badge:not(.shut) i');if(dots.length)M.animate(dots,{opacity:[1,.25,1]},{duration:2,repeat:Infinity,ease:'easeInOut'});}
+
+/* ---------- headline split into words ---------- */
+const h1=$('#h1');
+h1.innerHTML=h1.textContent.split(' ').map(w=>`<span class="m"><span class="w">${w}</span></span>`).join(' ');
+
+/* ---------- motion ---------- */
+if(!anim){showAll();$('.fronttools').hidden=true;}
+else{
+  const {animate,inView,stagger,scroll,hover,press}=M;
+  // headline and intro
+  animate('#h1 .w',{y:['110%','0%']},{duration:.6,delay:stagger(.07),ease:[.22,1,.36,1]});
+  animate('.hp',{opacity:[0,1],y:[10,0]},{duration:.5,delay:stagger(.1,{startDelay:.35})});
+  // shop front: draw the outlines, fill, then drop the stock in (replayable)
+  const front=$('#front');
+  const shapes=[...front.querySelectorAll('rect,circle,path')].filter(e=>!e.classList.contains('keep'));
+  const its=[...front.querySelectorAll('.it')];
+  shapes.forEach(s=>{s.setAttribute('pathLength','1');if(!s.getAttribute('stroke')){s.setAttribute('stroke','#15131F');s.setAttribute('stroke-width','2');s.dataset.added='1';}});
+  let idle=[],paused=false,run=0;
+  const stopIdle=()=>{idle.forEach(c=>c.stop());idle=[];};
+  const startIdle=()=>{
+    stopIdle();
+    // gentle, slow movement: mannequins sway, bags bob
+    const moves=[{y:[0,-3,0]},{rotate:[0,2.5,0,-2.5,0]},{rotate:[0,-2.5,0,2.5,0]},{y:[0,-6,0]},{y:[0,-4,0]},{rotate:[0,3,0,-3,0]}];
+    its.forEach((el,i)=>idle.push(animate(el,moves[i],{duration:3.2+i*.35,repeat:Infinity,ease:'easeInOut',delay:i*.2})));
+    if(paused) idle.forEach(c=>c.pause());
+  };
+  const intro=()=>{
+    const me=++run; stopIdle();
+    shapes.forEach(s=>{s.style.strokeDasharray='1';s.style.strokeDashoffset='1';s.style.strokeOpacity='1';if(s.getAttribute('fill')!=='none')s.style.fillOpacity='0';});
+    front.querySelectorAll('.keep,.sign').forEach(e=>e.style.opacity=0);
+    animate(shapes,{strokeDashoffset:[1,0]},{duration:.7,delay:stagger(.018),ease:'easeInOut'}).finished.then(()=>{
+      if(me!==run) return;
+      animate(shapes.filter(s=>s.getAttribute('fill')!=='none'),{fillOpacity:[0,1]},{duration:.4,delay:stagger(.01)});
+      animate(front.querySelectorAll('.keep,.sign'),{opacity:[0,1]},{duration:.4,delay:.2});
+      animate(its,{y:[-14,0]},{type:'spring',stiffness:500,damping:14,delay:stagger(.08)}).finished.then(()=>{if(me===run)startIdle();});
+      setTimeout(()=>{if(me===run)shapes.forEach(s=>{if(s.dataset.added)animate(s,{strokeOpacity:[1,0]},{duration:.5})})},900);
+    });
+  };
+  intro();
+  $('#replay').addEventListener('click',intro);
+  $('#pausebtn').addEventListener('click',e=>{paused=!paused;e.currentTarget.setAttribute('aria-pressed',paused);e.currentTarget.textContent=paused?'Play motion':'Pause motion';idle.forEach(c=>paused?c.pause():c.play());});
+  // tap or hover an item: it jumps and wiggles
+  its.forEach(el=>el.addEventListener('pointerenter',()=>{if(!paused)animate(el,{scale:[1,1.08,1],rotate:[0,-6,5,0]},{duration:.5,ease:'easeOut'});}));
+  its.forEach(el=>el.addEventListener('click',()=>animate(el,{y:[0,-26,0],scale:[1,1.1,1]},{duration:.55,ease:'easeOut'})));
+  // the drawing tilts toward the pointer
+  const hero=$('.hero'),tin=$('#tiltin');
+  hero.addEventListener('pointermove',e=>{if(paused||e.pointerType!=='mouse')return;const r=tin.getBoundingClientRect();const dx=(e.clientX-(r.left+r.width/2))/r.width,dy=(e.clientY-(r.top+r.height/2))/r.height;animate(tin,{rotateY:dx*10,rotateX:-dy*8},{type:'spring',stiffness:120,damping:18});});
+  hero.addEventListener('pointerleave',()=>animate(tin,{rotateY:0,rotateX:0},{type:'spring',stiffness:120,damping:18}));
+  // scroll: progress bar and hero parallax
+  scroll(animate('#prog',{scaleX:[0,1]},{ease:'linear'}));
+  scroll(animate('#front',{y:[0,90],rotate:[0,-2]},{ease:'linear'}),{target:$('.hero'),offset:['start start','end start']});
+  // reveals
+  inView('#cats',()=>{animate('.cat',{opacity:[0,1],y:[18,0]},{duration:.45,delay:stagger(.06),ease:'easeOut'});},{amount:.15});
+  inView('.stats',()=>{
+    animate('.stat',{opacity:[0,1],y:[14,0]},{duration:.45,delay:stagger(.08)});
+    $$('.num').forEach((n,i)=>{const to=+n.dataset.to,d=+n.dataset.d;animate(0,to,{duration:1.3,delay:i*.08,ease:'easeOut',onUpdate:v=>n.textContent=v.toFixed(d)});});
+  },{amount:.3});
+  inView('#visit .card',el=>{animate(el,{opacity:[0,1],y:[18,0]},{duration:.45});},{amount:.2});
+  // micro-interactions
+  hover('.cat',el=>{animate(el,{y:-6},{duration:.2});return()=>animate(el,{y:0},{duration:.25})});
+  press('.btn,.chip',el=>{animate(el,{scale:.95},{duration:.1});return()=>animate(el,{scale:1},{type:'spring',stiffness:600,damping:18})});
+}
+
+/* ---------- trek kit (Konva) ---------- */
+const box=$('#stage');
+const items=[
+  {k:'cap',label:'Cap'},{k:'jacket',label:'Down jacket'},{k:'bag',label:'Trekking bag'},{k:'shoes',label:'Trekking shoes'}
+];
+let stage,packed=new Set(),nodes={};
+const msg=t=>$('#kitmsg').textContent=t;
+const status=()=>{
+  $$('#kitbtns .btn').forEach(b=>b.disabled=packed.has(b.dataset.k));
+  if(packed.size===4) msg('Kit ready: cap, down jacket, trekking bag and trekking shoes. Ask for them at the counter.');
+  else msg(`${packed.size} of 4 packed.`);
+};
+$('#kitbtns').innerHTML=items.map(i=>`<button class="btn" type="button" data-k="${i.k}">Pack ${i.label.toLowerCase()}</button>`).join('');
+function shape(k){
+  const g=new K.Group();
+  if(k==='cap'){g.add(new K.Path({data:'M-32 8 C-32 -26 22 -26 22 8 Z',fill:'#EA7A1F'}),new K.Rect({x:14,y:2,width:30,height:9,cornerRadius:4,fill:'#c4620f'}));}
+  if(k==='jacket'){g.add(new K.Path({data:'M-30 -38 L30 -38 L42 38 L-42 38 Z',fill:'#7C3AED'}),new K.Path({data:'M-30 -38 L-46 22 L-34 24 Z M30 -38 L46 22 L34 24 Z',fill:'#5B21B6'}),new K.Line({points:[0,-38,0,38],stroke:'#fff',strokeWidth:3}),new K.Line({points:[-38,-8,38,-8],stroke:'#5B21B6',strokeWidth:2}),new K.Line({points:[-40,14,40,14],stroke:'#5B21B6',strokeWidth:2}));}
+  if(k==='bag'){g.add(new K.Rect({x:-28,y:-40,width:56,height:80,cornerRadius:14,fill:'#15131F'}),new K.Rect({x:-18,y:2,width:36,height:26,cornerRadius:6,fill:'#EA7A1F'}),new K.Arc({x:0,y:-40,innerRadius:12,outerRadius:18,angle:180,rotation:180,fill:'#15131F'}));}
+  if(k==='shoes'){g.add(new K.Path({data:'M-44 12 L-44 -6 L-14 -6 L-4 -20 L12 -20 L12 -6 L44 4 L44 12 Z',fill:'#15131F'}),new K.Rect({x:-44,y:12,width:88,height:7,cornerRadius:3,fill:'#EA7A1F'}));}
+  return g;
+}
+function build(){
+  if(!K||!box.clientWidth) return;
+  const W=box.clientWidth, narrow=W<520;
+  const B=narrow?{w:360,h:650}:{w:600,h:480};
+  const s=W/B.w; box.style.height=Math.round(B.h*s)+'px';
+  if(stage) stage.destroy();
+  stage=new K.Stage({container:box,width:W,height:Math.round(B.h*s)});
+  const bg=new K.Layer({listening:false}), fg=new K.Layer();
+  bg.scale({x:s,y:s});fg.scale({x:s,y:s});
+  stage.add(bg,fg);
+  const cx=narrow?140:190;
+  const slots=narrow
+    ?{cap:{x:cx,y:60},jacket:{x:cx,y:200},bag:{x:cx+122,y:200},shoes:{x:cx,y:350}}
+    :{cap:{x:cx,y:62},jacket:{x:cx,y:210},bag:{x:cx+130,y:210},shoes:{x:cx,y:385}};
+  const homes=narrow
+    ?{cap:{x:90,y:490},jacket:{x:270,y:490},bag:{x:90,y:590},shoes:{x:270,y:590}}
+    :{cap:{x:500,y:80},jacket:{x:500,y:185},bag:{x:500,y:290},shoes:{x:500,y:395}};
+  // trekker
+  bg.add(new K.Circle({x:cx,y:slots.cap.y+30,radius:24,fill:'#DDD0FB'}));
+  bg.add(new K.Rect({x:cx-38,y:slots.cap.y+60,width:76,height:slots.shoes.y-slots.cap.y-110,cornerRadius:18,fill:'#DDD0FB'}));
+  bg.add(new K.Rect({x:cx-30,y:slots.shoes.y-60,width:24,height:56,cornerRadius:8,fill:'#DDD0FB'}),new K.Rect({x:cx+6,y:slots.shoes.y-60,width:24,height:56,cornerRadius:8,fill:'#DDD0FB'}));
+  bg.add(new K.Line({points:[cx-38,slots.cap.y+80,cx-62,slots.cap.y+170],stroke:'#DDD0FB',strokeWidth:14,lineCap:'round'}),new K.Line({points:[cx+38,slots.cap.y+80,cx+62,slots.cap.y+170],stroke:'#DDD0FB',strokeWidth:14,lineCap:'round'}));
+  const outline={};
+  for(const i of items){
+    const p=slots[i.k];
+    outline[i.k]=new K.Rect({x:p.x-50,y:p.y-46,width:100,height:92,cornerRadius:10,stroke:'#7C3AED',strokeWidth:2,dash:[7,6],opacity:.8});
+    bg.add(outline[i.k]);
+    bg.add(new K.Text({x:p.x-50,y:p.y+48,width:100,align:'center',text:i.label,fontSize:12,fontFamily:'JetBrains Mono, monospace',fill:'#6B6880'}));
+  }
+  if(!narrow) bg.add(new K.Rect({x:440,y:30,width:120,height:420,cornerRadius:12,stroke:'#DDD0FB',strokeWidth:2,dash:[7,6]}));
+  bg.add(new K.Text({x:narrow?20:440,y:narrow?430:12,width:narrow?320:120,align:'center',text:'Drag from here',fontSize:12,fontFamily:'JetBrains Mono, monospace',fill:'#7C3AED'}));
+  nodes={};
+  const dur=anim?.35:0;
+  const place=(k,instant)=>{
+    const n=nodes[k],p=slots[k];packed.add(k);n.draggable(false);
+    outline[k].dash([]);outline[k].opacity(1);outline[k].fill('#F1EBFE');bg.batchDraw();
+    if(instant||!dur){n.position(p);n.scale({x:1,y:1});}
+    else n.to({x:p.x,y:p.y,scaleX:1,scaleY:1,duration:dur,easing:K.Easings.BackEaseOut});
+    status();
+  };
+  for(const i of items){
+    const n=shape(i.k);n.position(packed.has(i.k)?slots[i.k]:homes[i.k]);n.draggable(!packed.has(i.k));
+    n.on('mouseenter',()=>{if(n.draggable())stage.container().style.cursor='grab'});
+    n.on('mouseleave',()=>stage.container().style.cursor='');
+    n.on('dragstart',()=>{n.moveToTop();if(dur)n.to({scaleX:1.12,scaleY:1.12,duration:.15});});
+    n.on('dragend',()=>{
+      const pos=n.position();
+      const hit=items.find(j=>Math.hypot(pos.x-slots[j.k].x,pos.y-slots[j.k].y)<70);
+      if(hit&&hit.k===i.k){place(i.k);return;}
+      if(hit) msg(`That spot is for the ${hit.label.toLowerCase()}. Try another one.`);
+      n.to({x:homes[i.k].x,y:homes[i.k].y,scaleX:1,scaleY:1,duration:dur||.01,easing:K.Easings.EaseOut});
+    });
+    fg.add(n);nodes[i.k]=n;
+    if(packed.has(i.k)){outline[i.k].dash([]);outline[i.k].fill('#F1EBFE');}
+  }
+  box._place=place;
+}
+if(K){
+  build();
+  let t;const ro=new ResizeObserver(()=>{clearTimeout(t);t=setTimeout(build,150)});ro.observe(box);
+  $('#kitbtns').addEventListener('click',e=>{const b=e.target.closest('.btn');if(b&&!packed.has(b.dataset.k)&&box._place)box._place(b.dataset.k);});
+  $('#kitreset').addEventListener('click',()=>{packed=new Set();build();status();});
+  status();
+}else{$('#kit').hidden=true;}
+}
+</script>
+</body>
+</html>
