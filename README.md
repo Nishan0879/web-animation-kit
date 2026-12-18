@@ -6,7 +6,11 @@ Inspired by the list of 14 animation repos shared by Max ([@maxinspo](https://x.
 
 ## See it in action
 
-A real test on a small clothing and trekking shop: a website (Motion + Konva), a TikTok and Reels promo video (Remotion) and a GIF (gifenc), all from one request. Files and source are in [examples/xl-brand on GitHub](https://github.com/Nishan0879/web-animation-kit/tree/main/examples/xl-brand).
+**v1.1 demo:** a shop page with CSS scroll animations, View Transitions, a GSAP pinned scroll story, a SplitText headline and a 3D pack you can spin (Three.js). Files, video and source are in [examples/xl-brand-v1.1 on GitHub](https://github.com/Nishan0879/web-animation-kit/tree/main/examples/xl-brand-v1.1).
+
+![v1.1 demo](https://raw.githubusercontent.com/Nishan0879/web-animation-kit/main/examples/xl-brand-v1.1/demo.gif)
+
+**v1.0 test:** a real test on a small clothing and trekking shop: a website (Motion + Konva), a TikTok and Reels promo video (Remotion) and a GIF (gifenc), all from one request. Files and source are in [examples/xl-brand on GitHub](https://github.com/Nishan0879/web-animation-kit/tree/main/examples/xl-brand).
 
 ![Shop front drawing itself](https://raw.githubusercontent.com/Nishan0879/web-animation-kit/main/examples/xl-brand/shop-front.gif)
 
@@ -73,7 +77,7 @@ Upload `SKILL.md` and the files in `references/`, then say "Follow SKILL.md" and
 web-animation-kit/
 ├── SKILL.md            how to pick, build, check and deliver
 ├── references/         one file per library or CSS feature, plus recipes.md
-├── examples/xl-brand/  test project (on GitHub): website, video, GIF and source
+├── examples/           on GitHub: xl-brand (v1.0 test) and xl-brand-v1.1 (new features demo)
 ├── README.md
 └── LICENSE
 ```

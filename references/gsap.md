@@ -1,6 +1,6 @@
 # GSAP (GreenSock Animation Platform)
 
-Repo: github.com/greensock/GSAP · Standard "No Charge" GSAP License (not MIT) · checked at v3.13 (Dec 2026)
+Repo: github.com/greensock/GSAP · Standard "No Charge" GSAP License (not MIT) · checked at v3.15 (Dec 2026)
 Docs: gsap.com/docs/v3
 
 A full animation toolkit for any framework: tweens, timelines, scroll animation (ScrollTrigger), split text, SVG morphing, drag, Flip layout animation and more. Since 2025 it is **100% free, including all the plugins that used to be paid** (SplitText, MorphSVG, ScrollSmoother and others), also for commercial work.
